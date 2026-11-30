@@ -1,0 +1,18 @@
+digraph CasosUso {
+  graph [rankdir=LR, bgcolor=white, nodesep=0.38, ranksep=1.0, fontname="Liberation Sans", label="CASOS DE USO - KINGDOM DEFENSE", labelloc=t, fontsize=15];
+  node [fontname="Liberation Sans", fontsize=11, color="#353535", penwidth=1.1];
+  jugador [label="JUGADOR", shape=box, style=rounded, width=1.1];
+  nube [label="SERVICIO\nSUPABASE", shape=box, style=rounded];
+  subgraph cluster_juego {
+    label="VIDEOJUEGO GODOT"; color="#999999"; style=rounded;
+    iniciar [label="Iniciar partida", shape=ellipse];
+    torres [label="Construir y mejorar\ntorres", shape=ellipse];
+    jugar [label="Defender rondas\ny calcular puntos", shape=ellipse];
+    guardar [label="Guardar puntuación", shape=ellipse];
+    ranking [label="Consultar TOP 10", shape=ellipse];
+    error [label="Mostrar error\nde conexión", shape=ellipse];
+  }
+  jugador -> iniciar; jugador -> torres; jugador -> jugar; jugador -> guardar; jugador -> ranking;
+  guardar -> nube [label="POST HTTPS", fontsize=9]; ranking -> nube [label="GET HTTPS", fontsize=9];
+  guardar -> error [style=dashed, label="si falla", fontsize=9]; ranking -> error [style=dashed];
+}

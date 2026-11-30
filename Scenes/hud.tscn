@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b7mrpyabna6m5"]
+
+[node name="HUD" type="CanvasLayer" unique_id=681865153]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=2111517772]
+offset_right = 165.0
+offset_bottom = 103.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1618201404]
+layout_mode = 2
+
+[node name="Oro" type="Label" parent="MarginContainer/VBoxContainer" unique_id=499820362]
+texture_filter = 1
+layout_mode = 2
+text = "Oro: 100"
+
+[node name="Vida" type="Label" parent="MarginContainer/VBoxContainer" unique_id=127076468]
+texture_filter = 1
+layout_mode = 2
+text = "Vida: 50"
+
+[node name="ComprarTorre" type="Button" parent="MarginContainer/VBoxContainer" unique_id=2037564121]
+texture_filter = 1
+layout_mode = 2
+text = "Comprar torre: $100
+"

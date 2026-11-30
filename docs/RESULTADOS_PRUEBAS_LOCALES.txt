@@ -1,0 +1,121 @@
+Ejecución local de pruebas de validación (Node.js 22; 23-Nov-2026)
+TAP version 13
+# (node:752) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: P-01 puntuación válida
+ok 1 - P-01 puntuación válida
+  ---
+  duration_ms: 1.876268
+  type: 'test'
+  ...
+# Subtest: P-02 alias recortado y normalizado
+ok 2 - P-02 alias recortado y normalizado
+  ---
+  duration_ms: 1.229415
+  type: 'test'
+  ...
+# Subtest: P-03 alias vacío rechazado
+ok 3 - P-03 alias vacío rechazado
+  ---
+  duration_ms: 0.159905
+  type: 'test'
+  ...
+# Subtest: P-04 alias de más de 24 rechazado
+ok 4 - P-04 alias de más de 24 rechazado
+  ---
+  duration_ms: 0.163039
+  type: 'test'
+  ...
+# Subtest: P-05 alias con etiquetas rechazado
+ok 5 - P-05 alias con etiquetas rechazado
+  ---
+  duration_ms: 0.215396
+  type: 'test'
+  ...
+# Subtest: P-06 puntuación negativa rechazada
+ok 6 - P-06 puntuación negativa rechazada
+  ---
+  duration_ms: 0.173761
+  type: 'test'
+  ...
+# Subtest: P-07 puntuación no numérica rechazada
+ok 7 - P-07 puntuación no numérica rechazada
+  ---
+  duration_ms: 0.251748
+  type: 'test'
+  ...
+# Subtest: P-08 puntuación fraccionaria rechazada
+ok 8 - P-08 puntuación fraccionaria rechazada
+  ---
+  duration_ms: 0.168528
+  type: 'test'
+  ...
+# Subtest: P-09 puntuación fuera de límite rechazada
+ok 9 - P-09 puntuación fuera de límite rechazada
+  ---
+  duration_ms: 1.083716
+  type: 'test'
+  ...
+# Subtest: P-10 UUID inválido rechazado
+ok 10 - P-10 UUID inválido rechazado
+  ---
+  duration_ms: 0.672439
+  type: 'test'
+  ...
+# Subtest: P-11 ronda cero rechazada
+ok 11 - P-11 ronda cero rechazada
+  ---
+  duration_ms: 1.907042
+  type: 'test'
+  ...
+# Subtest: P-12 ronda máxima aceptada
+ok 12 - P-12 ronda máxima aceptada
+  ---
+  duration_ms: 0.125884
+  type: 'test'
+  ...
+# Subtest: P-13 vida fuera de rango rechazada
+ok 13 - P-13 vida fuera de rango rechazada
+  ---
+  duration_ms: 0.055809
+  type: 'test'
+  ...
+# Subtest: P-14 tipo victoria validado
+ok 14 - P-14 tipo victoria validado
+  ---
+  duration_ms: 0.083216
+  type: 'test'
+  ...
+# Subtest: P-15 carga no objeto rechazada
+ok 15 - P-15 carga no objeto rechazada
+  ---
+  duration_ms: 0.06728
+  type: 'test'
+  ...
+# Subtest: P-16 alias con caracteres españoles aceptado
+ok 16 - P-16 alias con caracteres españoles aceptado
+  ---
+  duration_ms: 0.050564
+  type: 'test'
+  ...
+# Subtest: P-17 transformación de ranking compatible con Godot
+ok 17 - P-17 transformación de ranking compatible con Godot
+  ---
+  duration_ms: 0.151429
+  type: 'test'
+  ...
+# Subtest: P-18 relación embebida como arreglo
+ok 18 - P-18 relación embebida como arreglo
+  ---
+  duration_ms: 0.078705
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 380.651629

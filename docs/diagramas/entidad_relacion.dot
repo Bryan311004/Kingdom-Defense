@@ -1,0 +1,7 @@
+digraph ER {
+  graph [rankdir=LR, bgcolor=white, label="MODELO ENTIDAD-RELACIÓN", labelloc=t, fontname="Liberation Sans", fontsize=15, ranksep=1.1];
+  node [shape=record, fontname="Liberation Sans", fontsize=11, color="#353535", margin="0.13,0.1"];
+  jugadores [label="{JUGADORES|id_jugador (PK · UUID)\lalias (único normalizado)\lfecha_registro\l}"];
+  partidas [label="{PARTIDAS|id_partida (PK · UUID)\lid_jugador (FK · UUID)\lpuntuacion\lnivel_alcanzado\lvida / victoria\lfecha_partida\l}"];
+  jugadores -> partidas [label="1                  N", color="#353535", arrowhead=vee, fontsize=11];
+}

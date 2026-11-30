@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://h5kuic2vlwx2"]
+
+[ext_resource type="Texture2D" uid="uid://dflnqxbysw54t" path="res://Assets/Towers/Proyectil/Arows1(1).png" id="1_f8cdk"]
+[ext_resource type="Script" uid="uid://cshqm1txw4or7" path="res://Scripts/projectile.gd" id="1_yr2qt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8xwd3"]
+size = Vector2(16, 4)
+
+[node name="Projectile" type="Area2D" unique_id=342128780]
+z_index = 4
+collision_layer = 8
+collision_mask = 2
+script = ExtResource("1_yr2qt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1179843326]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_8xwd3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=34496753]
+texture_filter = 1
+texture = ExtResource("1_f8cdk")

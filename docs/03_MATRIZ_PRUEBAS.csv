@@ -1,0 +1,14 @@
+ID,Requisito,Prueba,Resultado esperado,Estado,Evidencia
+TC-01,"RF-09/RF-10",Guardar puntuación,Registro en jugadores y partidas,PENDIENTE EN SUPABASE,Captura tablas y HTTP 201
+TC-02,RF-11,Consultar ranking,TOP 10 ordenado desde nube,PENDIENTE CON API V2,Captura GET y Godot
+TC-03,RF-12,Reabrir juego,Puntuaciones persisten,PENDIENTE,Captura dos ejecuciones
+TC-04,RF-12,Segunda PC,Misma clasificación en ambas,PROBADO PREVIAMENTE CON API V1,Prueba reportada usuario
+TC-05,RNF-02,Desconectar Internet,Mensaje sin cierre ni bloqueo,PENDIENTE,Captura pantalla
+TC-06,RF-14,Score negativo,HTTP 400 sin fila,PENDIENTE,Captura Test
+TC-07,RF-14,Score tipo cadena,HTTP 400 sin fila,PENDIENTE,Captura Test
+TC-08,RF-15,Reintento mismo UUID,HTTP 200 duplicado true sin segunda fila,PENDIENTE,Capturas y SQL
+TC-09,RF-15,Mismo UUID otros datos,HTTP 409,PENDIENTE,Captura Test
+TC-10,RF-11,Ranking vacío,Arreglo [] sin crash,PENDIENTE API V2,Captura GET
+TC-11,RF-03/RF-04,Construir mejorar defender,Combate sigue operativo,PENDIENTE,Capturas juego
+TC-12,RF-16,Ranking desde menú inicial,TOP 10 y botón VOLVER,PENDIENTE,Captura juego
+P-01 a P-18,RF-14,Validaciones y formato,18/18 pruebas pasan,APROBADO LOCAL,tests/validacion.test.mjs

@@ -1,0 +1,15 @@
+digraph Componentes {
+  graph [rankdir=TB, bgcolor=white, fontname="Liberation Sans", nodesep=0.5, ranksep=0.55, label="DIAGRAMA DE COMPONENTES", labelloc=t, fontsize=15];
+  node [shape=box, style="rounded", color="#3e3e3e", fontname="Liberation Sans", fontsize=11, margin="0.15,0.13"];
+  subgraph cluster_cliente {
+    label="CLIENTE - GODOT 4"; color="#a1a1a1"; style=rounded;
+    juego [label="lvl_1.gd\nOleadas, puntuación e interfaz"];
+    globales [label="globals.gd\nConfiguración de partida"];
+    cloud [label="cloud_ranking.gd\nHTTPRequest + UUID + mensajes"];
+    juego -> globales [label="lee valores", fontsize=9]; juego -> cloud [label="guardar / consultar", fontsize=9];
+  }
+  api [label="EDGE FUNCTION - ranking\nindex.ts + validacion.ts\nGET / POST y validaciones", style="rounded,filled", fillcolor="#f5f5f5"];
+  db [label="POSTGRESQL (SUPABASE)\njugadores 1:N partidas\nRPC registrar_partida", style="rounded,filled", fillcolor="#f5f5f5"];
+  cloud -> api [label="HTTPS · JSON", fontsize=10]; api -> db [label="SDK / service_role (servidor)", fontsize=10];
+  db -> api [label="resultados", fontsize=9, constraint=false]; api -> cloud [label="JSON / estado HTTP", fontsize=9, constraint=false];
+}
