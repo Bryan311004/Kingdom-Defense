@@ -2,8 +2,8 @@
 
 **Kingdom Defense** es un videojuego de estrategia tipo Tower Defense, desarrollado en **Godot 4**. El jugador protege una aldea de oleadas de enemigos colocando y mejorando torres. Incluye economía, puntuación por partida y clasificación global.
 
-**Responsable del repositorio:** [Bryan311004](https://github.com/Bryan311004).  
-**Equipo y roles:** los nombres de los participantes y sus responsabilidades se documentarán con los datos confirmados del equipo; no se atribuyen contribuciones a personas sin evidencia.
+**Desarrollador único:** Bryan Antonio Cabrera Sanchez ([Bryan311004](https://github.com/Bryan311004)).  
+**Responsabilidades:** diseño y planificación del videojuego, programación en Godot, integración con Supabase, pruebas, control de versiones y documentación. El proyecto se desarrolla individualmente.
 
 ## Funcionalidades
 
